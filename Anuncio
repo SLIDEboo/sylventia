@@ -1,13 +1,1 @@
-{
-  "items": [
-    {
-      "id": "1796589957560",
-      "title": "prueba",
-      "message": "prueba",
-      "ack": "He leído y comprendido este comunicado",
-      "at": 1796589957560,
-      "block": false,
-      "expires": null
-    }
-  ]
-}
+{"items":[]}
