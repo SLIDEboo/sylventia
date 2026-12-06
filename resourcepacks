@@ -1,5 +1,198 @@
-[
+Sylventia:
+  },  
   {
+    "name": "Canon.PC.Wallpapers",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/Canon.PC.Wallpapers.zip"
+  },
+  {
+    "name": "CavsCobbleMons.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/CavsCobbleMons.RP.zip"
+  },
+  {
+    "name": "Classic.Grass",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/Classic.Grass.zip"
+  },
+  {
+    "name": "Cobblemon.Interface.Modded",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/Cobblemon.Interface.Modded.zip"
+  },
+  {
+    "name": "Cobblemon.Interface.Modded.rpo",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/Cobblemon.Interface.Modded.zip.rpo"
+  },
+  {
+    "name": "Cobblemon.Interface",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/Cobblemon.Interface.zip"
+  },
+  {
+    "name": "Cobblemon.Interface.rpo",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/Cobblemon.Interface.zip.rpo"
+  },
+  {
+    "name": "CobbleMotion.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/CobbleMotion.RP.zip"
+  },
+  {
+    "name": "COBBLEVERSE.RCTmod.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/COBBLEVERSE.RCTmod.RP.zip"
+  },
+  {
+    "name": "COBBLEVERSE.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/COBBLEVERSE.RP.zip"
+  },
+  {
+    "name": "COBBLEVERSE.Soundtrack",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/COBBLEVERSE.Soundtrack.zip"
+  },
+  {
+    "name": "Comforts.Modernized",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/Comforts.Modernized.zip"
+  },
+  {
+    "name": "E19.Cobblemon.Minimap.Icons",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/E19.Cobblemon.Minimap.Icons.zip"
+  },
+  {
+    "name": "EeveelutionsReimagined.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/EeveelutionsReimagined.RP.zip"
+  },
+  {
+    "name": "Emissive.Cobblemon.Ores",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/Emissive.Cobblemon.Ores.zip"
+  },
+  {
+    "name": "Fresh.Animations",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/Fresh.Animations.zip"
+  },
+  {
+    "name": "Fresh.Icons",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/Fresh.Icons.zip"
+  },
+  {
+    "name": "FullyHisuianStarters.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/FullyHisuianStarters.RP.zip"
+  },
+  {
+    "name": "GlitchDex.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/GlitchDex.RP.zip"
+  },
+  {
+    "name": "HydroReanimodel.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/HydroReanimodel.RP.zip"
+  },
+  {
+    "name": "JigglyRadio",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/JigglyRadio.zip"
+  },
+  {
+    "name": "LackingMons.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/LackingMons.RP.zip"
+  },
+  {
+    "name": "Low.Fire",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/Low.Fire.zip"
+  },
+  {
+    "name": "MissingMons.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/MissingMons.RP.zip"
+  },
+  {
+    "name": "MundialMons.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/MundialMons.RP.zip"
+  },
+  {
+    "name": "MysticMons.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/MysticMons.RP.zip"
+  },
+  {
+    "name": "OJsAnimations.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/OJsAnimations.RP.zip"
+  },
+  {
+    "name": "Original.Pokemon.Battle.Music",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/Original.Pokemon.Battle.Music.zip"
+  },
+  {
+    "name": "PlanetaCobblemon.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/PlanetaCobblemon.RP.zip"
+  },
+  {
+    "name": "PokeDiscs",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/PokeDiscs.zip"
+  },
+  {
+    "name": "Pokemans.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/Pokemans.RP.zip"
+  },
+  {
+    "name": "PokeRods3D",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/PokeRods3D.zip"
+  },
+  {
+    "name": "TDmon.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/TDmon.RP.zip"
+  },
+  {
+    "name": "ATM.x.MSD.RP",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/z.DO.NOT.ENABLE.z.ATM.x.MSD.-.Credits.Only.zip"
+  },
+  {
+    "name": "z.DO.NOT.ENABLE.z.CavsCobbleMons.-.Credits.Only",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/z.DO.NOT.ENABLE.z.CavsCobbleMons.-.Credits.Only.zip"
+  },
+  {
+    "name": "z.DO.NOT.ENABLE.z.CobbleMotion.-.Credits.Only",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/z.DO.NOT.ENABLE.z.CobbleMotion.-.Credits.Only.zip"
+  },
+  {
+    "name": "z.DO.NOT.ENABLE.z.E19.Minimap.Icons.-.Credits.Only",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/z.DO.NOT.ENABLE.z.E19.Minimap.Icons.-.Credits.Only.zip"
+  },
+  {
+    "name": "z.DO.NOT.ENABLE.z.GlitchDex.-.Credits.Only",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/z.DO.NOT.ENABLE.z.GlitchDex.-.Credits.Only.zip"
+  },
+  {
+    "name": "z.DO.NOT.ENABLE.z.Hydro.Reanimodel.-.Credits.Only",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/z.DO.NOT.ENABLE.z.Hydro.Reanimodel.-.Credits.Only.zip"
+  },
+  {
+    "name": "z.DO.NOT.ENABLE.z.LackingMons.-.Credits.Only",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/z.DO.NOT.ENABLE.z.LackingMons.-.Credits.Only.zip"
+  },
+  {
+    "name": "z.DO.NOT.ENABLE.z.MissingMons.-.Credits.Only",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/z.DO.NOT.ENABLE.z.MissingMons.-.Credits.Only.zip"
+  },
+  {
+    "name": "z.DO.NOT.ENABLE.z.MundialMons.-.Credits.Only",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/z.DO.NOT.ENABLE.z.MundialMons.-.Credits.Only.zip"
+  },
+  {
+    "name": "z.DO.NOT.ENABLE.z.MysticMons.-.Credits.Only",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/z.DO.NOT.ENABLE.z.MysticMons.-.Credits.Only.zip"
+  },
+  {
+    "name": "z.DO.NOT.ENABLE.z.PlanetaCobblemon.-.Credits.Only",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/z.DO.NOT.ENABLE.z.PlanetaCobblemon.-.Credits.Only.zip"
+  },
+  {
+    "name": "z.DO.NOT.ENABLE.z.Pokemans.-.Credits.Only",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/z.DO.NOT.ENABLE.z.Pokemans.-.Credits.Only.zip"
+  },
+  {
+    "name": "z.DO.NOT.ENABLE.z.TDmon.-.Credits.Only",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/z.DO.NOT.ENABLE.z.TDmon.-.Credits.Only.zip"
+  },
+  {
+    "name": "z.DO.NOT.ENABLE.z.Terralith.-.Credits.Only",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/z.DO.NOT.ENABLE.z.Terralith.-.Credits.Only.zip"
   }
 ]
+
+Pruebas:
+  },
+  {
+    "name": "Canon.PC.Wallpapers",
+    "url": "https://github.com/SLIDEboo/sylventia/releases/download/resourcepacks/Canon.PC.Wallpapers.zip"
   },
