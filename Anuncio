@@ -1,1 +1,13 @@
-{"items":[]}
+{
+  "items": [
+    {
+      "id": "1796589817718",
+      "title": "a",
+      "message": "a",
+      "ack": "He leído y comprendido este comunicado",
+      "at": 1796589817718,
+      "block": false,
+      "expires": 1796589900000
+    }
+  ]
+}
