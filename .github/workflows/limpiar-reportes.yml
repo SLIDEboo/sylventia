@@ -1,0 +1,30 @@
+name: Limpiar archivos de tickets borrados
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: 'Solo listar, sin borrar'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: limpiar-reportes
+
+jobs:
+  limpiar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node .github/scripts/limpiar-reportes.js
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          GUILD_ID: '1231650734500483132'
+          REPO: ${{ github.repository }}
+          DRY_RUN: ${{ inputs.prueba && '1' || '0' }}
