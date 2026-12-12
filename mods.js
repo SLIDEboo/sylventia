@@ -902,10 +902,6 @@ Sylventia:
   name: "voicechat-fabric-1.21.1-2.6.18",
   url: "https://github.com/SLIDEboo/sylventia/releases/download/mods-pruebas/voicechat-fabric-1.21.1-2.6.18.jar"
 },
-{
-    "name": "tbcs-fabric-1.21.1-0.14.1-beta.jar",
-    "url": "https://github.com/SLIDEboo/sylventia/releases/download/mods-pruebas/tbcs-fabric-1.21.1-0.14.1-beta.jar"
-},
 ]
 ];
 module.exports = mods;
