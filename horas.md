@@ -1,5 +1,5 @@
-🥇 **Slidee__** — 22m
+🥇 **Slidee__**: 46m
 
-_Última actualización: 27 sept · 14:13_
+_Última actualización: 12 dic · 19:58_
 
-<!-- DATOS:{"players":{"Slidee__":1298379},"discordMessageId":null}-->
+<!--HORAS_DATA:{"players":{"Slidee__":2737884},"discordMessageId":null}:HORAS_DATA-->
